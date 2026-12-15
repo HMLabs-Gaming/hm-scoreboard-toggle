@@ -12,6 +12,7 @@ jobs:
     uses: HMLabs-Gaming/release-workflows/.github/workflows/release-artifacts.yml@main
     with:
       project-slug: hm-scoreboard-toggle
+      modrinth-project-id: e8MHqdVK
       curseforge-project-id: "1742106"
       version-type: release
       java-version: "25"

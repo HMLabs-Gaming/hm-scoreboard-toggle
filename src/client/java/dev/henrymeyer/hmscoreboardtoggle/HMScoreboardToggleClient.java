@@ -22,7 +22,7 @@ public final class HMScoreboardToggleClient implements ClientModInitializer {
     private static final KeyMapping TOGGLE_SCOREBOARD = KeyMappingHelper.registerKeyMapping(
             new KeyMapping(
                     "key.hm-scoreboard-toggle.toggle_scoreboard",
-                    InputConstants.Type.KEYSYM,
+                    InputConstants.Type.KEYBOARD,
                     InputConstants.KEY_K,
                     CATEGORY));
 
@@ -34,9 +34,9 @@ public final class HMScoreboardToggleClient implements ClientModInitializer {
         // Preserve the original vanilla renderer and skip it only while hidden.
         HudElementRegistry.replaceElement(
                 VanillaHudElements.SCOREBOARD,
-                vanillaScoreboard -> (graphics, deltaTracker) -> {
+                vanillaScoreboard -> graphics -> {
                     if (scoreboardVisible) {
-                        vanillaScoreboard.extractRenderState(graphics, deltaTracker);
+                        vanillaScoreboard.extractRenderState(graphics);
                     }
                 });
 
