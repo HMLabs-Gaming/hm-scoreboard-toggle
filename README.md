@@ -3,7 +3,7 @@
 [![Curseforge](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_vector.svg)](https://www.curseforge.com/minecraft/mc-mods/hm-scoreboard-toggle)
 [![GitHub](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/github_vector.svg)](https://github.com/henrymmey/hm-scoreboard-toggle)
 
-A minimal, client-side Fabric mod for Minecraft Java Edition **26.4**. Press **K** to hide or show the vanilla scoreboard sidebar.
+A minimal, client-side Fabric mod for Minecraft Java Edition **26.4.1**. Press **K** to hide or show the vanilla scoreboard sidebar.
 
 ## Features
 
@@ -14,10 +14,10 @@ A minimal, client-side Fabric mod for Minecraft Java Edition **26.4**. Press **K
 
 ## Installation
 
-1. Install Fabric Loader for Minecraft 26.4 and Fabric API **0.169.4+26.4**.
-2. Download or build `hm-scoreboard-toggle-26.4-1.0.0.jar`.
+1. Install Fabric Loader for Minecraft 26.4.1 and Fabric API **0.170.0+26.4.1**.
+2. Download or build `hm-scoreboard-toggle-26.4.1-1.0.0.jar`.
 3. Put the JAR in your Minecraft `mods` folder.
-4. Start the Fabric 26.4 profile and press **K** in a world.
+4. Start the Fabric 26.4.1 profile and press **K** in a world.
 
 ## Build from source
 
@@ -26,7 +26,7 @@ Install **Java 25**. Then run:
 - **Windows:** `gradlew.bat build`
 - **Linux/macOS:** `chmod +x ./gradlew && ./gradlew build`
 
-The distributable JAR is written to `build/libs/hm-scoreboard-toggle-26.4-1.0.0.jar` (do not use the `-sources.jar` file).
+The distributable JAR is written to `build/libs/hm-scoreboard-toggle-26.4.1-1.0.0.jar` (do not use the `-sources.jar` file).
 
 ## Implementation
 
@@ -34,9 +34,9 @@ The mod registers a configurable Fabric key mapping and wraps the vanilla `SCORE
 
 ## Compatibility
 
-- Minecraft Java Edition: **26.4**
+- Minecraft Java Edition: **26.4.1**
 - Fabric Loader: **0.20.1 or newer**
-- Fabric API: **0.169.4+26.4**
+- Fabric API: **0.170.0+26.4.1**
 - Java: **25 or newer**
 
 ## License
