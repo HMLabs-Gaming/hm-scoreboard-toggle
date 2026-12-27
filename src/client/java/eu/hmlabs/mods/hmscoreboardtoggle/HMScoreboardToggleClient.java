@@ -1,4 +1,4 @@
-package dev.henrymeyer.hmscoreboardtoggle;
+package eu.hmlabs.mods.hmscoreboardtoggle;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import net.fabricmc.api.ClientModInitializer;

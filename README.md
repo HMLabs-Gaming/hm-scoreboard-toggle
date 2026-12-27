@@ -15,7 +15,7 @@ A minimal, client-side Fabric mod for Minecraft Java Edition **26.4.1**. Press *
 ## Installation
 
 1. Install Fabric Loader for Minecraft 26.4.1 and Fabric API **0.170.0+26.4.1**.
-2. Download or build `hm-scoreboard-toggle-26.4.1-1.0.0.jar`.
+2. Download or build `hm-scoreboard-toggle-26.4.1-1.1.0.jar`.
 3. Put the JAR in your Minecraft `mods` folder.
 4. Start the Fabric 26.4.1 profile and press **K** in a world.
 
@@ -26,7 +26,7 @@ Install **Java 25**. Then run:
 - **Windows:** `gradlew.bat build`
 - **Linux/macOS:** `chmod +x ./gradlew && ./gradlew build`
 
-The distributable JAR is written to `build/libs/hm-scoreboard-toggle-26.4.1-1.0.0.jar` (do not use the `-sources.jar` file).
+The distributable JAR is written to `build/libs/hm-scoreboard-toggle-26.4.1-1.1.0.jar` (do not use the `-sources.jar` file).
 
 ## Implementation
 

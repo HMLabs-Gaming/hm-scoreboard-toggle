@@ -12,7 +12,7 @@
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["dev.henrymeyer.hmscoreboardtoggle.HMScoreboardToggleClient"]
+    "client": ["eu.hmlabs.mods.hmscoreboardtoggle.HMScoreboardToggleClient"]
   },
   "depends": {
     "fabricloader": ">=0.20.1",
